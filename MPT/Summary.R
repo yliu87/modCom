@@ -10,7 +10,7 @@
 mptAdaptCut <- function(
   d,            # sample of minimum discrepancies (num[nsim])
   alpha = .01,  # target conditional close-fit proportion (num)
-  zero = 1e-8  # tolerance for zero discrepancy (num)
+  zero = 1e-8   # tolerance for zero discrepancy (num)
 )
 {
   p0 <- mean(d <= zero, na.rm = T)
